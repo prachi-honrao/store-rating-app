@@ -1,5 +1,4 @@
 # Roxileer — Store Rating Platform
-> FullStack Intern Coding Challenge  
 > Stack: React.js · Express.js · MySQL
 
 ---
@@ -7,7 +6,7 @@
 ## Project Structure
 
 ```
-roxileer/
+store-rating-web-app/
 ├── backend/
 │   ├── config/
 │   │   ├── db.js               MySQL pool
@@ -23,7 +22,7 @@ roxileer/
 │   │   ├── auth.js
 │   │   ├── admin.js
 │   │   └── stores.js
-│   ├── .env.example
+│   ├── .env
 │   ├── package.json
 │   └── server.js
 │
@@ -67,7 +66,7 @@ mysql -u root -p < backend/config/schema.sql
 ### 2 — Backend `.env`
 ```
 cd backend
-cp .env.example .env
+cp .env
 # Edit .env: set DB_PASSWORD and JWT_SECRET
 ```
 
